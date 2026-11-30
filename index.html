@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index,follow">
+  <title>Fliqza Launcher Privacy Policy</title>
+  <style>
+    :root { color-scheme: light; --ink:#202124; --muted:#5f6368; --line:#e5e7eb; --accent:#5b4bdb; --bg:#f7f7fb; }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.7 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif; }
+    main { max-width:860px; margin:36px auto; padding:38px 42px; background:#fff; border:1px solid var(--line); border-radius:18px; box-shadow:0 8px 32px rgba(20,20,40,.06); }
+    h1 { margin:0 0 8px; font-size:2rem; line-height:1.2; }
+    h2 { margin:30px 0 8px; font-size:1.2rem; }
+    p, li { color:#303238; }
+    .meta { color:var(--muted); margin:0 0 24px; }
+    a { color:var(--accent); overflow-wrap:anywhere; }
+    code { background:#f1f2f6; padding:2px 5px; border-radius:5px; }
+    footer { margin-top:32px; padding-top:18px; border-top:1px solid var(--line); color:var(--muted); font-size:.92rem; }
+    @media(max-width:600px) { main { margin:0; padding:26px 20px; border:0; border-radius:0; } h1 {font-size:1.65rem;} }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Fliqza Launcher Privacy Policy</h1>
+  <p class="meta"><strong>Effective date:</strong> 30 November 2026<br>
+  <strong>Developer:</strong> Fliqza Official<br>
+  <strong>App:</strong> Fliqza Launcher<br>
+  <strong>Package name:</strong> <code>com.fliqza.launcher</code></p>
+
+  <p>This Privacy Policy explains how Fliqza Launcher accesses, uses, stores and shares information when you use the app. Fliqza is an Android home-screen launcher. Please read this policy together with any in-app disclosures and consent screens.</p>
+
+  <h2>1. Information used by Fliqza Launcher</h2>
+  <p>Fliqza reads the launchable apps exposed by Android so it can display the app drawer, search apps, let you select app targets for gestures and choose apps for the optional App Lock feature. App labels, package identifiers, icons and launcher activity information are processed locally on your device for these functions.</p>
+  <p>Selected App Lock lists, launcher preferences, widget configuration and saved gesture templates are stored in the app's private on-device storage. Fliqza does not require you to create an online account to use the launcher.</p>
+
+  <h2>2. Optional Accessibility Service</h2>
+  <p>If you enable the optional Accessibility Service, Android provides Fliqza with window-state-change events and the package identifier of the app that comes to the foreground. Fliqza uses this information locally to enforce the apps you selected for App Lock. The service is also used for the floating draw control and Android's screen-lock action when you enable those features.</p>
+  <p>Fliqza is configured not to retrieve other apps' window contents or read screen text, messages, typed text, passwords or screenshots. You can disable the service at any time in Android Accessibility settings. The service is optional; review the in-app disclosure and consent screen before enabling it.</p>
+
+  <h2>3. Handwriting recognition and Google ML Kit</h2>
+  <p>Fliqza uses Google ML Kit Digital Ink Recognition for handwriting recognition. The handwriting strokes you draw and the recognition result are processed on your device. According to Google's ML Kit documentation, this handwriting input and recognition result are processed on-device and are not sent to Google servers. An internet connection may be used to download the initial language model and obtain model updates, bug fixes and hardware compatibility information.</p>
+  <p>Google's published Android SDK disclosure for ML Kit describes diagnostic and usage-analytics data that may be collected by the SDK, including device information (such as manufacturer, model and Android version/build), app information (package name and app version), device or per-installation identifiers as applicable, performance metrics, API configuration, feature input/output sizes, feature version, event type and error codes. For Digital Ink Recognition, configured languages are also included. Google states that this SDK data is encrypted in transit using HTTPS and is not transferred by the SDK to third parties. These SDK diagnostics are separate from the handwriting strokes and recognition results.</p>
+  <p>More information: <a href="https://developers.google.com/ml-kit/terms">Google ML Kit Terms</a>, <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit Android data disclosure</a> and <a href="https://developers.google.com/ml-kit/vision/digital-ink-recognition">Digital Ink Recognition</a>.</p>
+
+  <h2>4. Google Play purchases</h2>
+  <p>Fliqza offers optional paid editions through Google Play Billing. Google Play handles the payment process and payment details. Fliqza does not receive your full payment-card or bank-account details. The app requests product information and checks purchase information returned by Google Play to determine whether the Free, Plus or Ultra edition should be enabled. It acknowledges completed purchases through Google Play and can query Google Play again to restore purchases.</p>
+  <p>For the billing flow, Fliqza supplies Google Play with an obfuscated identifier derived from a random installation identifier. The app stores the resulting edition status and verification time in its private on-device preferences. Fliqza does not operate its own billing server or external purchase-verification API in this release.</p>
+
+  <h2>5. Sharing and sale</h2>
+  <p>Fliqza does not operate an account service, advertising service, dedicated analytics platform or Fliqza backend endpoint in this release, and Fliqza does not sell personal information. Google receives information as described above through Google Play Billing and the Google ML Kit SDK. Google processes that information under its own applicable terms and privacy documentation.</p>
+
+  <h2>6. Backups and exports</h2>
+  <p>Android app backup is disabled for Fliqza. If you use the export or backup feature, you choose the destination through Android's document picker. The exported file is handled by the destination you select. Fliqza does not upload that file to a Fliqza server.</p>
+
+  <h2>7. Retention and deletion</h2>
+  <p>Launcher preferences, App Lock selections, widget configuration, saved gestures, installation identifier and locally stored edition status remain in the app's private storage until you remove the relevant information in the app (where an option is provided), clear the app's storage or uninstall Fliqza. Exported files remain wherever you chose to save them; manage or delete those files through that destination.</p>
+  <p>Google ML Kit diagnostic data, model-delivery information and Google Play purchase records are handled by Google under its applicable terms and retention practices. Contact Google for requests relating to information held by Google.</p>
+
+  <h2>8. Security</h2>
+  <p>Fliqza stores launcher preferences and gesture files in Android app-private storage and uses Android's system authentication prompt for biometric or device-credential checks. Network connections used by included Google services are governed by those services' security practices. No Fliqza online account or Fliqza cloud storage is included in this release.</p>
+
+  <h2>9. Children's privacy</h2>
+  <p>Fliqza is a general-purpose launcher and is not designed specifically for children. The developer's Google Play target-audience declaration should be consulted for the intended audience of the published app. Parents or guardians who have a privacy concern about a child's use of Fliqza can contact the developer using the address below.</p>
+
+  <h2>10. Changes to this policy</h2>
+  <p>This policy may be updated when Fliqza's features, included SDKs or data practices change. The latest version will be published at the privacy-policy URL linked from the Fliqza Launcher Google Play listing. Please review it periodically.</p>
+
+  <h2>11. Contact</h2>
+  <p>For privacy questions or concerns, contact:</p>
+  <p><strong>Fliqza Official</strong><br>
+  Email: <a href="mailto:fliqzadev@gmail.com">fliqzadev@gmail.com</a></p>
+
+  <footer>Fliqza Launcher · Package: com.fliqza.launcher · Effective 30 November 2026</footer>
+</main>
+</body>
+</html>
